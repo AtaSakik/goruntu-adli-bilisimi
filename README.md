@@ -14,10 +14,11 @@ Bir fotoğrafı önce kendimiz sahteleştiriyoruz, sonra EXIF, hata seviyesi ana
 | `sunum.pptx`, `sunum.pdf` | Konu anlatımı slaytları (yalnızca teslim zip'inde) |
 | `veri/` | Örnek görüntüler ve önceden hesaplanmış dedektör puanları |
 | `requirements.txt` | Yerel kurulum için paketler |
+| `LICENSE` | Kodun lisansı (MIT) |
 
 ## Kurulum
 
-**Colab (önerilen):** Yukarıdaki düğmeye tıklayın, ardından *Çalışma zamanı → Tümünü çalıştır*. GPU gerekmez. Örnek görüntüleri ilk hücre kendisi indirir.
+**Colab (önerilen):** Yukarıdaki düğmeye tıklayın, ardından *Çalışma zamanı → Tümünü çalıştır*. GPU gerekmez, yaklaşık bir dakika sürer. Örnek görüntüleri ilk hücre kendisi indirir.
 
 **Kendi bilgisayarınızda:** Python 3.10 veya üzeri gerekir.
 
@@ -27,6 +28,8 @@ jupyter lab goruntu_adli_bilisimi.ipynb
 ```
 
 `veri` klasörü defterin yanındaysa indirme yapılmaz. Dedektör modeli (87 MB) ilk çalıştırmada Hugging Face'ten iner, sonraki çalıştırmalarda bilgisayardan okunur.
+
+14 Aralık 2026'da Google Colab'da ve Windows 11 üzerinde Python 3.12 ile baştan sona çalıştırılıp doğrulandı.
 
 ## Veri kaynakları ve lisanslar
 
