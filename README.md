@@ -57,7 +57,7 @@ Aynı dedektör, resmî ön işlemesiyle ve 0,5 eşiğiyle 1.603 görüntüde bi
 | [OpenFakeTiny](https://huggingface.co/datasets/ComplexDataLab/OpenFakeTiny) test bölümü | 641 gerçek, 609 üretilmiş | CC BY-NC 4.0 (OpenFake) |
 | [DiffusionDB](https://huggingface.co/datasets/poloclub/diffusiondb), fotoğraf istemleri | 90 üretilmiş | CC0 |
 | [Rapidata 2024](https://huggingface.co/datasets/Rapidata/Flux_SD3_MJ_Dalle_Human_Coherence_Dataset) | 125 üretilmiş | CDLA-Permissive-2.0 |
-| Rapidata 2026, üç istem × 61 üretici | 138 üretilmiş | CC BY 4.0 |
+| Rapidata 2026, üç istem ve toplam 61 üretici | 138 üretilmiş | CC BY 4.0 |
 
 Veri setleri farklı biçimde hazırlandığı için oranlar kesin bir sıralama değil, bir eğilim gösterir.
 
